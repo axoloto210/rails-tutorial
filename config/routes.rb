@@ -11,4 +11,6 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index"
+  resources :products
+  # root "products#index" トップページへのアクセスでproductsのindexアクションを実行。メソッドが空の時はindex.html.erbの内容がレンダリングされる。
 end
