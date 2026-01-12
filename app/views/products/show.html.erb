@@ -2,6 +2,7 @@
 <% cache @product do %>
   <h1><%= @product.name %></h1>
 <% end %>
+<%= render "inventory", product: @product %>
 
 <%= link_to "Back", products_path %>
 <% if authenticated? %>
